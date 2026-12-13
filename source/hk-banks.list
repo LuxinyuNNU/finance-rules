@@ -1,0 +1,73 @@
+# 香港持牌银行（传统银行 + 数字银行）
+# 严格限定香港本地实体域名，排除跨区共享根域名（hsbc.com / sc.com / dbs.com / citi.com / ocbc.com / fubon.com）
+
+# === 中银香港及集团 ===
+DOMAIN-SUFFIX,bochk.com
+DOMAIN-SUFFIX,bankofchina.com.hk
+DOMAIN-SUFFIX,bocpay.com.hk
+DOMAIN-SUFFIX,boci.com.hk
+DOMAIN-SUFFIX,bocigroup.com
+DOMAIN-SUFFIX,boclife.com.hk
+DOMAIN-SUFFIX,etdsinfo.com
+DOMAIN-SUFFIX,ncb.com.hk
+DOMAIN-SUFFIX,nanyangbank.com
+DOMAIN-SUFFIX,chiyubank.com
+
+# === 汇丰香港 & 恒生银行 ===
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN,hk.hsbc.com
+DOMAIN,hsbc.edge.sdk.awswaf.com
+DOMAIN,cdnbc.wup.hsbc.com.hk
+DOMAIN-SUFFIX,hangseng.com
+DOMAIN-SUFFIX,hangseng.com.hk
+
+# === 渣打 / 花旗 / 星展 / 华侨（仅香港域名） ===
+DOMAIN-SUFFIX,sc.com.hk
+DOMAIN-SUFFIX,standardchartered.com.hk
+DOMAIN-KEYWORD,standardchartered-hk
+DOMAIN-SUFFIX,citibank.com.hk
+DOMAIN-SUFFIX,citi.com.hk
+DOMAIN-SUFFIX,dbs.com.hk
+DOMAIN-SUFFIX,ocbc.com.hk
+DOMAIN-SUFFIX,ocbcwhhk.com
+
+# === 中资港行 ===
+DOMAIN-SUFFIX,icbcasia.com
+DOMAIN-SUFFIX,ccb.com.hk
+DOMAIN,asia.ccb.com
+DOMAIN-SUFFIX,cmbwinglungbank.com
+DOMAIN-SUFFIX,winglungbank.com
+DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,bankcomm.com.hk
+DOMAIN-SUFFIX,cmbc.com.hk
+DOMAIN-SUFFIX,cebbank.com.hk
+DOMAIN-SUFFIX,spdb.com.hk
+
+# === 其他香港传统本地银行 ===
+DOMAIN-SUFFIX,hkbea.com
+DOMAIN-SUFFIX,bea.com.hk
+DOMAIN-SUFFIX,dahsing.com
+DOMAIN-SUFFIX,dahsing.com.hk
+DOMAIN-SUFFIX,chbank.com
+DOMAIN-SUFFIX,shacombank.com.hk
+DOMAIN-SUFFIX,publicbank.com.hk
+DOMAIN-SUFFIX,fubonbank.com.hk
+DOMAIN-SUFFIX,tybhk.com.hk
+DOMAIN-SUFFIX,bodintl.com
+DOMAIN-SUFFIX,wlbank.com
+DOMAIN-SUFFIX,wlb.com.mo
+
+# === 香港数字银行（原虚拟银行） ===
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zabank.com
+DOMAIN-SUFFIX,zainvest.group
+DOMAIN-SUFFIX,zajourney.com
+DOMAIN-SUFFIX,mox.com
+DOMAIN-SUFFIX,livi.hk
+DOMAIN-SUFFIX,livibank.com
+DOMAIN-SUFFIX,welab.bank
+DOMAIN-SUFFIX,fusionbank.com
+DOMAIN-SUFFIX,paob.com.hk
+DOMAIN-SUFFIX,antbank.hk
+DOMAIN-SUFFIX,airstarbank.com
+DOMAIN-SUFFIX,elebank.com

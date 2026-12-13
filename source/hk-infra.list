@@ -1,0 +1,19 @@
+# 香港金融基础设施、监管机构、本地支付与行情资讯
+
+# === 交易所与监管机构 ===
+DOMAIN-SUFFIX,hkex.com.hk
+DOMAIN-SUFFIX,hkexnews.hk
+DOMAIN-SUFFIX,sfc.hk
+DOMAIN-SUFFIX,hkma.gov.hk
+DOMAIN-SUFFIX,hkicl.com.hk
+DOMAIN-SUFFIX,ia.org.hk
+DOMAIN-SUFFIX,mpfa.org.hk
+
+# === 本地支付与行情资讯 ===
+DOMAIN-SUFFIX,octopus.com.hk
+DOMAIN-SUFFIX,alipayhk.com
+DOMAIN-SUFFIX,tapngo.com.hk
+DOMAIN-SUFFIX,payme.hsbc.com.hk
+DOMAIN-SUFFIX,aastocks.com
+DOMAIN-SUFFIX,etnet.com.hk
+DOMAIN-SUFFIX,infocastfn.com
