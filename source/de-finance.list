@@ -1,0 +1,62 @@
+# 德国持牌银行、数字银行、券商与金融监管/征信
+# 严格限定德国实体，不触碰美/港/英/新金融机构及第三方埋点 SDK
+
+# === N26 ===
+DOMAIN-SUFFIX,n26.com
+DOMAIN-SUFFIX,n26.de
+DOMAIN-SUFFIX,n26.eu
+DOMAIN-SUFFIX,tech26.de
+DOMAIN-SUFFIX,number26.de
+DOMAIN-SUFFIX,number26.com
+DOMAIN-KEYWORD,number26
+
+# === 德国主流传统银行与直销银行 ===
+DOMAIN-SUFFIX,deutsche-bank.de
+DOMAIN-SUFFIX,db.com
+DOMAIN-SUFFIX,norisbank.de
+DOMAIN-SUFFIX,postbank.de
+DOMAIN-SUFFIX,maxblue.de
+DOMAIN-SUFFIX,commerzbank.de
+DOMAIN-SUFFIX,commerzbank.com
+DOMAIN-SUFFIX,comdirect.de
+DOMAIN-SUFFIX,sparkasse.de
+DOMAIN-SUFFIX,s-push-tan.de
+DOMAIN-SUFFIX,dkb.de
+DOMAIN-SUFFIX,ing.de
+DOMAIN-SUFFIX,ing-diba.de
+DOMAIN-SUFFIX,vr.de
+DOMAIN-SUFFIX,dzbank.de
+DOMAIN-SUFFIX,hvb.de
+DOMAIN-SUFFIX,hypovereinsbank.de
+DOMAIN-SUFFIX,consorsbank.de
+DOMAIN-SUFFIX,santander.de
+DOMAIN-SUFFIX,targobank.de
+DOMAIN-SUFFIX,kfw.de
+DOMAIN-SUFFIX,lbbw.de
+DOMAIN-SUFFIX,lbb.de
+DOMAIN-SUFFIX,bayernlb.com
+DOMAIN-SUFFIX,helaba.com
+DOMAIN-SUFFIX,nordlb.de
+DOMAIN-SUFFIX,saarlb.de
+
+# === 德国数字银行与 BaaS ===
+DOMAIN-SUFFIX,c24.de
+DOMAIN-SUFFIX,c24bank.de
+DOMAIN-SUFFIX,tomorrow.one
+DOMAIN-SUFFIX,solarisgroup.com
+DOMAIN-SUFFIX,solarisbank.de
+DOMAIN-SUFFIX,vivid.money
+
+# === 德国本土券商 ===
+DOMAIN-SUFFIX,traderepublic.com
+DOMAIN-SUFFIX,traderepublic.de
+DOMAIN-SUFFIX,scalable.capital
+DOMAIN-SUFFIX,flatex.de
+DOMAIN-SUFFIX,smartbroker.de
+DOMAIN-SUFFIX,smartbrokerplus.de
+
+# === 德国金融监管与征信 ===
+DOMAIN-SUFFIX,bafin.de
+DOMAIN-SUFFIX,bundesbank.de
+DOMAIN-SUFFIX,schufa.de
+DOMAIN-SUFFIX,meineschufa.de
